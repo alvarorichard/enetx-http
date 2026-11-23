@@ -2,7 +2,7 @@
 
 package http2
 
-import native "github.com/enetx/http/internal/http2"
+import native "github.com/alvarorichard/enetx-http/internal/http2"
 
 type FrameType = native.FrameType
 

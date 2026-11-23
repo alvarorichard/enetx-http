@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/enetx/http/internal/gate"
+	"github.com/alvarorichard/enetx-http/internal/gate"
 )
 
 // A PacketNet is a group of communicating [PacketConn]s.

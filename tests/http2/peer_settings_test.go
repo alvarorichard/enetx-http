@@ -14,8 +14,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/http2"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/http2"
 	"golang.org/x/net/http2/hpack"
 )
 

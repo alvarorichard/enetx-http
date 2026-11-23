@@ -6,7 +6,7 @@ import (
 	"io"
 	"testing"
 
-	"github.com/enetx/http/internal"
+	"github.com/alvarorichard/enetx-http/internal"
 )
 
 type chunkFailureWriter struct {

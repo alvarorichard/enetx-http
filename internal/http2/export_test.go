@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/enetx/http/internal/httpcommon"
+	"github.com/alvarorichard/enetx-http/internal/httpcommon"
 
 	"golang.org/x/net/http2/hpack"
 )

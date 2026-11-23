@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/enetx/http/httptrace"
+	"github.com/alvarorichard/enetx-http/httptrace"
 )
 
 func TestNetworkHooksComposeOnceAcrossProtocolLayers(t *testing.T) {

@@ -12,7 +12,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 	"golang.org/x/net/http/httpguts"
 )
 

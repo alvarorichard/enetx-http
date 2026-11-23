@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/cookiejar"
-	"github.com/enetx/http/httptest"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/cookiejar"
+	"github.com/alvarorichard/enetx-http/httptest"
 	"golang.org/x/net/publicsuffix"
 )
 

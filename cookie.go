@@ -14,8 +14,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/enetx/http/internal/ascii"
-	"github.com/enetx/http/internal/godebug"
+	"github.com/alvarorichard/enetx-http/internal/ascii"
+	"github.com/alvarorichard/enetx-http/internal/godebug"
 )
 
 // A Cookie represents an HTTP cookie as sent in the Set-Cookie header of an

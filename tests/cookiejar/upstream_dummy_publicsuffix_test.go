@@ -4,7 +4,7 @@
 
 package cookiejar_test
 
-import "github.com/enetx/http/cookiejar"
+import "github.com/alvarorichard/enetx-http/cookiejar"
 
 type dummypsl struct {
 	List cookiejar.PublicSuffixList

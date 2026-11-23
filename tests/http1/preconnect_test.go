@@ -11,8 +11,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/httptest"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/httptest"
 )
 
 type preparationBody struct {

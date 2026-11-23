@@ -22,9 +22,9 @@ import (
 	"time"
 	_ "unsafe" // for linkname
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/internal/nettest"
-	"github.com/enetx/http/internal/testcert"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/internal/nettest"
+	"github.com/alvarorichard/enetx-http/internal/testcert"
 )
 
 // A Server is an HTTP server for use in end-to-end HTTP tests.

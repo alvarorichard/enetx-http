@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/enetx/http/httptrace"
-	"github.com/enetx/http/internal/headerorder"
-	"github.com/enetx/http/internal/httpcommon"
+	"github.com/alvarorichard/enetx-http/httptrace"
+	"github.com/alvarorichard/enetx-http/internal/headerorder"
+	"github.com/alvarorichard/enetx-http/internal/httpcommon"
 )
 
 type field struct{ name, value string }

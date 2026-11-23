@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 func TestRequestContentLengthFraming(t *testing.T) {

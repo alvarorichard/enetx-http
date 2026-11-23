@@ -16,7 +16,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/enetx/http/internal"
+	"github.com/alvarorichard/enetx-http/internal"
 )
 
 // Since net/http imports the http2 package, http2 cannot use any net/http types.

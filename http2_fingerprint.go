@@ -1,6 +1,6 @@
 package http
 
-import "github.com/enetx/http/internal/http2"
+import "github.com/alvarorichard/enetx-http/internal/http2"
 
 // HTTP2Fingerprint controls initial connection frames, request priorities and
 // header encoding and receive-credit batching. A nil value uses upstream defaults.

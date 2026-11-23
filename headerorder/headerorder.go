@@ -2,7 +2,7 @@
 // maintained outside the HTTP module. All protocols share one implementation.
 package headerorder
 
-import "github.com/enetx/http/internal/headerorder"
+import "github.com/alvarorichard/enetx-http/internal/headerorder"
 
 const (
 	HeaderOrderKey  = headerorder.HeaderOrderKey

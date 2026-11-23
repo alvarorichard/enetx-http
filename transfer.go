@@ -20,9 +20,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/enetx/http/httptrace"
-	"github.com/enetx/http/internal"
-	"github.com/enetx/http/internal/ascii"
+	"github.com/alvarorichard/enetx-http/httptrace"
+	"github.com/alvarorichard/enetx-http/internal"
+	"github.com/alvarorichard/enetx-http/internal/ascii"
 	"golang.org/x/net/http/httpguts"
 )
 

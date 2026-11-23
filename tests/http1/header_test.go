@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 var headerWriteTests = []struct {

@@ -31,7 +31,7 @@ import (
 	"time"
 	_ "unsafe" // for linkname
 
-	"github.com/enetx/http/internal"
+	"github.com/alvarorichard/enetx-http/internal"
 	"golang.org/x/net/http/httpguts"
 )
 

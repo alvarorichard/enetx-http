@@ -1,8 +1,8 @@
 package http2
 
 import (
-	"github.com/enetx/http"
-	native "github.com/enetx/http/internal/http2"
+	"github.com/alvarorichard/enetx-http"
+	native "github.com/alvarorichard/enetx-http/internal/http2"
 )
 
 type HPACKConfig = native.HPACKConfig

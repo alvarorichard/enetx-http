@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/httptrace"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/httptrace"
 )
 
 // Preconnect prepares an HTTP/2 connection in the transport's normal pool

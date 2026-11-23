@@ -14,7 +14,7 @@ import (
 	"strings"
 	"testing"
 
-	. "github.com/enetx/http"
+	. "github.com/alvarorichard/enetx-http"
 )
 
 var sniffTests = []struct {

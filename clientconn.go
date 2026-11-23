@@ -12,7 +12,7 @@ import (
 	"net/url"
 	"sync"
 
-	"github.com/enetx/http/httptrace"
+	"github.com/alvarorichard/enetx-http/httptrace"
 )
 
 // A ClientConn is a client connection to an HTTP server.

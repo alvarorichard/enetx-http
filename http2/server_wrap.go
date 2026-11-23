@@ -14,7 +14,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 type serverInternalState struct {

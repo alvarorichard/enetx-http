@@ -9,7 +9,7 @@ import (
 	"net"
 	"net/netip"
 
-	"github.com/enetx/http/internal/gate"
+	"github.com/alvarorichard/enetx-http/internal/gate"
 )
 
 // Listener is an in-memory test implementation of net.Listener.

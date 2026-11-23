@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/httptrace"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/httptrace"
 )
 
 func Example() {

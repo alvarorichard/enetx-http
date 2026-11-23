@@ -1,5 +1,5 @@
 // Package http2 exposes HTTP/2 transports and frame APIs backed by the single
-// HTTP/2 engine in github.com/enetx/http. No second protocol engine is compiled.
+// HTTP/2 engine in github.com/alvarorichard/enetx-http. No second protocol engine is compiled.
 // The public adapter is maintained for Surf's wire configuration, connection
 // APIs and h2c Upgrade support.
 //
@@ -9,7 +9,7 @@ package http2
 import (
 	"io"
 
-	native "github.com/enetx/http/internal/http2"
+	native "github.com/alvarorichard/enetx-http/internal/http2"
 )
 
 func NewFramer(w io.Writer, r io.Reader) *Framer       { return native.NewFramer(w, r) }

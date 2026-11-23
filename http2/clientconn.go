@@ -7,7 +7,7 @@ package http2
 import (
 	"context"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 func (cc *ClientConn) RoundTrip(req *http.Request) (*http.Response, error) {

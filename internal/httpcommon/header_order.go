@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/enetx/http/internal/headerorder"
+	"github.com/alvarorichard/enetx-http/internal/headerorder"
 )
 
 const (

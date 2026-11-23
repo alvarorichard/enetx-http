@@ -25,7 +25,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/enetx/http/internal/ascii"
+	"github.com/alvarorichard/enetx-http/internal/ascii"
 	"golang.org/x/net/http/httpguts"
 )
 

@@ -6,8 +6,8 @@ import (
 	"testing"
 	"testing/synctest"
 
-	"github.com/enetx/http"
-	. "github.com/enetx/http/internal/http2"
+	"github.com/alvarorichard/enetx-http"
+	. "github.com/alvarorichard/enetx-http/internal/http2"
 )
 
 func TestConnectionClosePolicy(t *testing.T) {

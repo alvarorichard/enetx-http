@@ -4,7 +4,7 @@
 
 package http
 
-import "github.com/enetx/http/internal"
+import "github.com/alvarorichard/enetx-http/internal"
 
 // DetectContentType implements the algorithm described
 // at https://mimesniff.spec.whatwg.org/ to determine the

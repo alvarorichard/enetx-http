@@ -16,7 +16,7 @@ import (
 	"time"
 	_ "unsafe" // for go:linkname
 
-	"github.com/enetx/http/internal/http2"
+	"github.com/alvarorichard/enetx-http/internal/http2"
 )
 
 // net/http supports HTTP/2 by default, but this support is removed when
@@ -571,7 +571,7 @@ func (t transportConfig) HTTP2Config() http2.Config {
 // transportFromH1Transport provides a way for HTTP/2 tests to extract
 // the http2.Transport from an http.Transport.
 //
-//go:linkname transportFromH1Transport github.com/enetx/http/internal/http2_test.transportFromH1Transport
+//go:linkname transportFromH1Transport github.com/alvarorichard/enetx-http/internal/http2_test.transportFromH1Transport
 func transportFromH1Transport(t *Transport) any {
 	t.nextProtoOnce.Do(t.onceSetNextProtoDefaults)
 	return t.h2Transport

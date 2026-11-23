@@ -19,8 +19,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/internal/ascii"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/internal/ascii"
 )
 
 // PublicSuffixList provides the public suffix of a domain. For example:

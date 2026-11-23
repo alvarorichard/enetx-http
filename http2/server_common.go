@@ -10,7 +10,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 // TrailerPrefix is a magic prefix for ResponseWriter.Header map keys

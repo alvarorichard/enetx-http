@@ -1,4 +1,4 @@
-module github.com/enetx/http
+module github.com/alvarorichard/enetx-http
 
 go 1.27
 

@@ -9,9 +9,9 @@ import (
 	"log"
 	"net/url"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/cookiejar"
-	"github.com/enetx/http/httptest"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/cookiejar"
+	"github.com/alvarorichard/enetx-http/httptest"
 )
 
 func Example_new() {

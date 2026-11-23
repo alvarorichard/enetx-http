@@ -48,8 +48,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/enetx/http/internal"
-	"github.com/enetx/http/internal/httpcommon"
+	"github.com/alvarorichard/enetx-http/internal"
+	"github.com/alvarorichard/enetx-http/internal/httpcommon"
 	"golang.org/x/net/http/httpguts"
 	"golang.org/x/net/http2/hpack"
 )

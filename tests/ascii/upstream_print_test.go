@@ -7,7 +7,7 @@ package ascii_test
 import (
 	"testing"
 
-	. "github.com/enetx/http/internal/ascii"
+	. "github.com/alvarorichard/enetx-http/internal/ascii"
 )
 
 func TestEqualFold(t *testing.T) {

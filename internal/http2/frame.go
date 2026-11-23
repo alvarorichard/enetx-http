@@ -15,7 +15,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/enetx/http/internal/httpsfv"
+	"github.com/alvarorichard/enetx-http/internal/httpsfv"
 	"golang.org/x/net/http/httpguts"
 	"golang.org/x/net/http2/hpack"
 )

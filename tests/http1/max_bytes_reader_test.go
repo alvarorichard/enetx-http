@@ -6,8 +6,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/httptest"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/httptest"
 )
 
 // Adapted from Go 1.27.4 TestServerMaxBytesHeaderRace:

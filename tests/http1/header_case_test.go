@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 func TestHTTP1ExplicitHeaderSpelling(t *testing.T) {

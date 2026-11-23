@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/enetx/http/httptrace"
+	"github.com/alvarorichard/enetx-http/httptrace"
 )
 
 // Preconnect prepares a pooled connection for req without sending the request

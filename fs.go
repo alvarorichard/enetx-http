@@ -24,8 +24,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/enetx/http/internal"
-	"github.com/enetx/http/internal/godebug"
+	"github.com/alvarorichard/enetx-http/internal"
+	"github.com/alvarorichard/enetx-http/internal/godebug"
 )
 
 // A Dir implements [FileSystem] using the native file system restricted to a

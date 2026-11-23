@@ -11,7 +11,7 @@ import (
 	"io"
 	"testing"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 func TestRecorder(t *testing.T) {

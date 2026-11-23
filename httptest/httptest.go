@@ -13,7 +13,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 // NewRequest wraps NewRequestWithContext using context.Background.

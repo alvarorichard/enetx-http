@@ -14,7 +14,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/enetx/http/httptrace"
+	"github.com/alvarorichard/enetx-http/httptrace"
 
 	"golang.org/x/net/http/httpguts"
 	"golang.org/x/net/http2/hpack"

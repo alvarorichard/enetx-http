@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 // tNow is the synthetic current time used as now during testing.

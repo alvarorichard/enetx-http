@@ -1,6 +1,6 @@
 package http2
 
-import "github.com/enetx/http"
+import "github.com/alvarorichard/enetx-http"
 
 // HasHTTP2Connection reports whether the shared native pool has a reusable
 // HTTP/2 session for req. It does not dial, send, reserve a stream, or touch the

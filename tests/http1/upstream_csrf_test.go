@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/httptest"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/httptest"
 )
 
 // httptestNewRequest works around https://go.dev/issue/73151.

@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/http2"
-	native "github.com/enetx/http/internal/http2"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/http2"
+	native "github.com/alvarorichard/enetx-http/internal/http2"
 )
 
 type rejectingFacadePool struct {

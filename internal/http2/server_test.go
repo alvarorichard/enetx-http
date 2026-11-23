@@ -30,12 +30,12 @@ import (
 	"time"
 	_ "unsafe" // for go:linkname
 
-	"github.com/enetx/http"
-	"github.com/enetx/http/httptest"
+	"github.com/alvarorichard/enetx-http"
+	"github.com/alvarorichard/enetx-http/httptest"
 
-	"github.com/enetx/http/internal/http2"
-	. "github.com/enetx/http/internal/http2"
-	"github.com/enetx/http/internal/testcert"
+	"github.com/alvarorichard/enetx-http/internal/http2"
+	. "github.com/alvarorichard/enetx-http/internal/http2"
+	"github.com/alvarorichard/enetx-http/internal/testcert"
 
 	"golang.org/x/net/http2/hpack"
 )

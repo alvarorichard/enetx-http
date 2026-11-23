@@ -3,7 +3,7 @@ package godebug_test
 import (
 	"testing"
 
-	. "github.com/enetx/http/internal/godebug"
+	. "github.com/alvarorichard/enetx-http/internal/godebug"
 )
 
 func TestCurrentEnvironmentAndLastSettingWins(t *testing.T) {

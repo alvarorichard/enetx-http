@@ -18,7 +18,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/enetx/http"
+	"github.com/alvarorichard/enetx-http"
 )
 
 type eofReader struct{}
